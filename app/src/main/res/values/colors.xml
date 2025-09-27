@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<color name="black">#FF000000</color>
+<color name="white">#FFFFFFFF</color>
+<color name="primary_color">#6FC6F4</color>
+<color name="secondary_color">#A5DEE5</color>
+<color name="background_color">#FAF7F0</color>
+<color name="card_background">#FFFFFF</color>
+<color name="income_bg">#E0F2E1</color>
+<color name="expense_bg">#37BBE2</color>
+<color name="income_text">#2E7D32</color>
+<color name="expense_text">#C62828</color>
+<color name="text_primary">#333333</color>
+<color name="text_secondary">#666666</color>
+</resources>
